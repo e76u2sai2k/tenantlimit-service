@@ -48,6 +48,7 @@ worth more than one token.
 | --- | --- |
 | `limiter.go` | Config validation, bucket state, refill, `Sweep`, `RetryAfter` |
 | `middleware.go` | `http.Handler` wrapper, tenant extraction, 429 response |
+| `extract/` | Composable `Header`, `QueryParam` and `Fallback` tenant extractors |
 
 ## Operational notes
 
